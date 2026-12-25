@@ -11,3 +11,4 @@ enabled = true
 [[kv_namespaces]]
 binding = "KV"
 id = "d148069cfe744cb9b842200bb93000c0"
+# deploy warp-yaml
